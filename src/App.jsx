@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import "./App.css";
 
 import Navbar from "./components/Navbar";
@@ -12,7 +12,7 @@ import Contact from "./pages/Contact";
 
 function App() {
   return (
-    <BrowserRouter basename="/REACT-PORTFOLIO">
+    <HashRouter>
 
       <Navbar />
 
@@ -26,7 +26,7 @@ function App() {
 
       <Footer />
 
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
