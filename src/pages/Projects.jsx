@@ -91,6 +91,60 @@ function Projects() {
           </div>
 
 
+          {/* DEV-HABITS — AI Habit Tracker */}
+
+          <div className="project-card">
+
+            <div className="project-image">
+              <span>DEV-HABITS</span>
+            </div>
+
+            <div className="project-content">
+
+              <h2>DEV-HABITS — AI Habit Tracker</h2>
+
+              <p>
+                A full-stack MERN habit tracker powered by Google Gemini AI
+                featuring daily and weekly tracking, 90-day activity heatmaps,
+                streak recovery coaching, weekly progress reports, and an
+                interactive AI habit chat.
+              </p>
+
+              <div className="project-tech">
+                <span>React</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MongoDB</span>
+                <span>Gemini AI</span>
+              </div>
+
+              <div className="project-links">
+
+                <a
+                  href="https://dev-habits.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-button"
+                >
+                  Live Demo ↗
+                </a>
+
+                <a
+                  href="https://github.com/deveshdadi/AI-POWERED-HABIT-TRACKER"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="project-button"
+                >
+                  GitHub
+                </a>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
           {/* Coming Soon */}
 
           <div className="project-card coming-soon">
