@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Redirecting... | Devesh Dadi</title>
+    <script>
+      (function () {
+        var base = "/REACT-PORTFOLIO";
+        var path = window.location.pathname;
+        var search = window.location.search || "";
+        var sub = path.indexOf(base) === 0 ? path.slice(base.length) : "/";
+        if (!sub || sub === "") sub = "/";
+        if (sub.length > 1 && sub.endsWith("/")) sub = sub.slice(0, -1);
+        if (sub.charAt(0) !== "/") sub = "/" + sub;
+        var target = window.location.origin + base + "/#" + sub + search;
+        window.location.replace(target);
+      })();
+    </script>
+    <noscript>
+      <meta http-equiv="refresh" content="0; url=/REACT-PORTFOLIO/" />
+    </noscript>
+  </head>
+  <body>
+    <p>Redirecting to <a href="/REACT-PORTFOLIO/">Devesh Dadi's Portfolio</a>...</p>
+  </body>
+</html>
